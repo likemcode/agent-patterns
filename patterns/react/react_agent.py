@@ -210,3 +210,4 @@ class ReActAgent:
                 entry["observation"] = step.observation
             trajectory.append(entry)
         return trajectory
+# updated: 2025-03-21
