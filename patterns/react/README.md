@@ -52,3 +52,4 @@ answer = agent.run("What is the square root of the population of Tokyo?")
 1. **Last-match parsing** for Action lines — the model sometimes mentions "Action:" inside its thought, so we take the last occurrence.
 2. **Max iterations** as a safety net — without it, a confused model can loop forever.
 3. **Observation truncation** — long tool outputs get trimmed to avoid blowing up the context window.
+# updated: 2025-04-09
