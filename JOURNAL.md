@@ -107,3 +107,4 @@ A year of building agent patterns. My biggest lessons:
 ### Apr 5, 2026 — Final benchmark update
 
 Updated all benchmarks with latest model versions. The patterns themselves hold up well — the relative rankings haven't changed much even as base model capabilities improve. Better models make every pattern better, but the gap between simple and complex patterns narrows. I think in another year, a single well-prompted agent might match multi-agent systems for most tasks.
+# updated: 2025-04-28
