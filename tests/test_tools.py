@@ -185,3 +185,4 @@ class TestToolRegistry:
         result = tool.execute()
         assert "failed" in result.lower()
         assert "boom" in result
+# updated: 2025-05-21
