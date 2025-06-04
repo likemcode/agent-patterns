@@ -158,3 +158,4 @@ class ChainOfThoughtAgent:
     def run_batch(self, questions: list[str]) -> list[CoTResult]:
         """Run CoT on multiple questions and return all results."""
         return [self.run(q) for q in questions]
+# updated: 2025-06-04
