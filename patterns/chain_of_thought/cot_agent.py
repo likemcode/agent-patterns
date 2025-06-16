@@ -159,3 +159,4 @@ class ChainOfThoughtAgent:
         """Run CoT on multiple questions and return all results."""
         return [self.run(q) for q in questions]
 # updated: 2025-06-04
+# updated: 2025-06-16
