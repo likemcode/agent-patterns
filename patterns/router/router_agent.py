@@ -199,3 +199,4 @@ class RouterAgent:
             "avg_confidence": sum(confidences) / len(confidences),
             "category_distribution": categories,
         }
+# updated: 2025-08-11
