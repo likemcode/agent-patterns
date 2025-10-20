@@ -82,3 +82,4 @@ See [JOURNAL.md](JOURNAL.md) for the full story of how my thinking evolved.
 ## License
 
 MIT — use whatever you find useful.
+# updated: 2025-10-20
