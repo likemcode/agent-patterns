@@ -84,3 +84,4 @@ See [JOURNAL.md](JOURNAL.md) for the full story of how my thinking evolved.
 MIT — use whatever you find useful.
 # updated: 2025-10-20
 # updated: 2025-10-23
+# updated: 2025-11-10
