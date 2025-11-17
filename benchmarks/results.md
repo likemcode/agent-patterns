@@ -64,3 +64,4 @@ Tested with GPT-4o and Claude 3.5 Sonnet across 50 questions per category.
 - **Multi-domain**: Router + specialized agents — only if you have 3+ distinct domains
 # updated: 2025-09-18b
 # updated: 2025-11-13
+# updated: 2025-11-17
