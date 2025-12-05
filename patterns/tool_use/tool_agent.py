@@ -157,3 +157,4 @@ class ToolAgent:
         """Return the number of tool calls made in the last run."""
         return len(self.call_history)
 # updated: 2025-05-08
+# updated: 2025-12-05a
