@@ -281,3 +281,4 @@ class LLMClient:
     def get_usage_summary(self) -> str:
         """Get a human-readable summary of token usage and costs."""
         return self.usage.summary()
+# updated: 2026-01-06
