@@ -53,3 +53,4 @@ answer = agent.run("What is the square root of the population of Tokyo?")
 2. **Max iterations** as a safety net — without it, a confused model can loop forever.
 3. **Observation truncation** — long tool outputs get trimmed to avoid blowing up the context window.
 # updated: 2025-04-09
+# updated: 2026-02-17
