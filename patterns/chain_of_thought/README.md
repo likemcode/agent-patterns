@@ -47,3 +47,4 @@ Model generates JSON:
 ## Key Insight
 
 The magic isn't in the prompting technique itself — it's that forcing the model to articulate intermediate steps makes it harder to skip logical jumps. When a model goes directly to an answer, it can make leaps that seem plausible but are wrong. When it has to write out each step, errors become more obvious (both to the model and to you when reviewing).
+# updated: 2026-02-22b

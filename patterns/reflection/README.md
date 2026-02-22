@@ -53,3 +53,4 @@ The revised version was correct. This is exactly the kind of bug that's easy to 
 - The generator and critic use different system prompts to simulate different perspectives
 - Critique is structured as JSON for programmatic processing
 - The `stop_on_no_issues` flag avoids wasting tokens when the first attempt is good
+# updated: 2026-02-22c

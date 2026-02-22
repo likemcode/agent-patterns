@@ -49,3 +49,4 @@ response = client.chat.completions.create(
 ## Key Insight
 
 The biggest win from native function calling isn't just reliability — it's composability. Because tool calls are structured data, you can easily log them, replay them, validate arguments against schemas, and build middleware. With text-based parsing, all of that is fragile string manipulation.
+# updated: 2026-02-22a
