@@ -282,3 +282,4 @@ class LLMClient:
         """Get a human-readable summary of token usage and costs."""
         return self.usage.summary()
 # updated: 2026-01-06
+# updated: 2026-04-07b
